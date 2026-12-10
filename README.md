@@ -1,2 +1,3 @@
-# .github
-Profile readme
+# Media Horizons Lab
+
+More info here.
